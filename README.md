@@ -172,7 +172,7 @@ Hi! I'm a full-stack web developer who builds and deploys web systems used by re
 
 ![GitHub stats](https://github-readme-stats.shion.dev/api?username=nokirokai&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 <br/>
-![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=nokirokai&theme=dark&hide_border=false&layout=compact&langs_count=8&hide=html,css)
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=nokirokai&theme=dark&hide_border=false&layout=compact&langs_count=8)
 <br>
 <img src="https://streak-stats.demolab.com?user=nokirokai&theme=default&hide_border=false&background=f0f7ff&ring=5BA4CF&fire=5BA4CF&currStreakLabel=5BA4CF&sideLabels=1a1a2e&dates=888" alt="GitHub streak" />
 
