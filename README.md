@@ -8,7 +8,7 @@
 
 <div align="center">
 <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&duration=3000&pause=800&color=5BA4CF&center=true&vCenter=true&width=520&lines=Hi+there!+I'm+nokirokai+%F0%9F%91%8B;Junior+Web+Developer;B+BSIT+Student+%40+Tarlac+State+University;Building+things+that+matter;Always+learning%2C+always+creating" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&duration=3000&pause=800&color=5BA4CF&center=true&vCenter=true&width=560&lines=Hi+there!+I'm+nokirokai+%F0%9F%91%8B;Full-Stack+Web+Developer;BSIT+Student+%40+Tarlac+State+University;React+%C2%B7+TypeScript+%C2%B7+Supabase;Cisco-certified+%C2%B7+400%2B+users+on+my+apps" alt="Typing SVG"/>
 </a>
 </div>
 <br><br>
@@ -31,15 +31,33 @@
 
 ```ts
 const nokirokai = {
-  role:       ["Junior Web Developer", "UI/UX Enthusiast", "Creative Technologist"],
-  school:     "Tarlac State University — BSIT Technical Service Management",
-  location:   "Philippines",
-  exploring:  ["WebApp Development", "Machine Learning"],
+  role:       ["Full-Stack Web Developer", "Freelancer", "UI/UX Enthusiast"],
+  school:     "Tarlac State University — BS Information Technology (Expected 2027)",
+  location:   "Tarlac, Philippines",
+  stack:      ["React", "TypeScript", "Supabase", "Tailwind CSS", "Hono + Deno"],
+  certified:  "Cisco (Cybersecurity, IT Support, Data & IoT, AI) + IBM SkillsBuild",
+  exploring:  ["Cybersecurity", "Generative AI", "Offline-first PWAs"],
+  openTo:     "OJT / internship in general IT",
   funFact:    "I turn caffeine and ideas into code",
 };
 ```
 
-Hi! I'm a passionate developer creating innovative and accessible tech experiences. Currently pursuing **WebApp development** and building projects that include **ML**. In my free time, I love learning new technologies, improving my coding skills, and exploring different creative projects.
+Hi! I'm a full-stack web developer who builds and deploys web systems used by real people, from a pharmacy system to student platforms with **400+ users**. I work mostly with **React**, **TypeScript**, **Supabase**, and **Tailwind CSS**, and I also have hands-on IT support and networking experience from my internship at Tarlac City Hall.
+
+<br>
+
+---
+
+### Achievements
+
+| | |
+|---|---|
+| **400+ users · 4.5M real-time messages** | FireSecretFox, a real-time messaging app for TSU students |
+| **59 students · 147 listings** | FireFindFox, a campus listings app for TSU students |
+| **Real-world deployments** | MediFlow for Baguio HSO (Health Services Office) pharmacy operations; Web-Based EDMS capstone for the LGU of Victoria |
+| **13 certificates in 2026** | Cisco (cybersecurity, networking, IT support, data & IoT, AI) and IBM SkillsBuild |
+| **Capstone evaluated vs. ISO/IEC 25010** | Document management system with hash-based tamper detection |
+| **IT Intern, Tarlac City Hall (2023)** | Troubleshooting, computer assembly, and network setup |
 
 <br>
 
@@ -78,12 +96,17 @@ Hi! I'm a passionate developer creating innovative and accessible tech experienc
 
 | Project | Description |
 |---------|-------------|
-| **AMB Clothing Website** | eCommerce platform built for today's fashion-forward audience — glassmorphism UI |
-| **TaRide Commuting Site** | Transport platform built to give users a fast, simple, and reliable commute experience |
-| **AMBpix PhotoBooth** | Creative cloud platform focused on visual content, photography, and media |
-| **MediFlow Baguio Pharmacy** | Online pharmacy management system that facilitates Baguio's chronic illness patients |
-| **Araneta Coliseum Seat System** | Seat management and real-time ticket system that streamlines events |
-| **SM TarPark** | Smart parking management system designed to improve vehicle monitoring |
+| **MediFlow Pharmacy System** | Solo-built pharmacy system for Baguio HSO: auth, inventory, dispensing, reporting, and e-prescriptions on Supabase |
+| **Web-Based EDMS (Capstone)** | Document management system for the LGU of Victoria with role-based access, inverted-index search, and hash-based integrity verification. React, TypeScript, Hono, Deno, Supabase |
+| **[FireSecretFox](https://firesecretfox.vercel.app/)** | Real-time messaging web app for TSU students: 400+ users, 4.5M messages |
+| **[FireFindFox](https://firefindfox.vercel.app/)** | Listings web app for TSU students: 59 students, 147 listings |
+| **[tabNtalks](http://tabntalks.online/)** | Student-only campus board with anonymous or alias posting, university-email login, and content review |
+| **WiFynd** | Community-powered free public Wi-Fi finder using DICT hotspot data, with offline access and a dark-mode map, designed for low-end devices |
+| **AMB Clothing Website** | Streetwear e-commerce with storefront, cart, wishlist, admin dashboard, and chatbot, tailored to the PH market |
+| **AMBpix PhotoBooth** | Interactive photobooth web app |
+| **TBGN TrikeGo** | Tricycle queue and dispatch web app |
+| **Taride** | AI-powered, multi-mode transport platform for Tarlac City |
+| **Cafe Wagon · Cafe Common Ground** | Web-based ordering systems |
 
 <br>
 
@@ -92,36 +115,70 @@ Hi! I'm a passionate developer creating innovative and accessible tech experienc
 ### Professional Journey
 
 ```
-2026 ──── Developer · MediFlow Pharmacy
-          Developed an online pharmacy management system for patients,
-          built the backend, database, and e-prescription features.
+2026 ──── Developer · MediFlow Pharmacy (Baguio HSO)
+          Solo-built the pharmacy system end to end: database, auth,
+          inventory, dispensing, reporting, UI, testing, and deployment.
+
+2026 ──── Developer · Web-Based EDMS Capstone (LGU of Victoria)
+          Document management with hash-based integrity verification,
+          evaluated against ISO/IEC 25010.
 
 2026 ──── Developer · AMB Clothing Website
-          eCommerce platform with a strong community identity,
-          glassmorphism design, and optimized UX.
+          Streetwear e-commerce with auth, cart, wishlist, and admin
+          dashboard, built solo.
 
-2026 ──── Developer · Araneta Coliseum Seats
-          Seat management and real-time ticket system
-          that streamlines events at scale.
+2026 ──── Developer · TSU Student Platforms
+          FireSecretFox, FireFindFox, and tabNtalks, serving
+          hundreds of TSU students.
+
+2023 ──── IT Intern · Tarlac City Hall
+          Troubleshooting, system maintenance, computer assembly,
+          and network setup.
 ```
 
 <br>
 
 ---
 
-### Github Stats
+### Certifications
+
+| Track | Certificates |
+|-------|--------------|
+| **Cisco · Security & Networking** | Network Defense · Ethical Hacker · Cyber Threat Management · Industrial Cybersecurity Essentials · Introduction to Cybersecurity |
+| **Cisco · IT Services & Support** | Hardware and Upgrade Support · IT Customer Support Basics |
+| **Cisco · Data & IoT** | Data Analytics Essentials · Introduction to IoT |
+| **Artificial Intelligence** | Core Generative AI Skills (Cisco) · Introduction to Modern AI (Cisco) · Prompt Like an Engineer (Cisco) · AI Fundamentals (IBM SkillsBuild) |
+
+<br>
+
+---
+
+### Seminars & Training
+
+- **DICT AI Roadshow 2026**: AI-Powered Productivity with Gemini for Google Workspace (Aug 2026)
+- **DICT Region IV-A**: Basic Office Productivity Tools (Aug 2026)
+- **PRESS START: Game Development in Region 8**: The Indie Journey (Aug 2026)
+- **Research Webinar** on T-Tests and ANOVA in Educational Research (Sep 2026)
+- **CyberConvergence 2026 Pre-Summit**: Enterprise Security Risk Assessment Program, University of Makati (Oct 2026)
+- **The Dev Pipeline 2026**: From Campus to Career, TSU College of Computer Studies (Nov 2026)
+
+<br>
+
+---
+
+### GitHub Stats
 
 <div align="center">
 
-![](https://github-readme-stats.shion.dev/api?username=nokirokai&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![GitHub stats](https://github-readme-stats.shion.dev/api?username=nokirokai&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 <br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=nokirokai&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![Top languages](https://github-readme-stats.shion.dev/api/top-langs/?username=nokirokai&theme=dark&hide_border=false&layout=compact&langs_count=8&hide=html,css)
 <br>
-<img src="https://streak-stats.demolab.com?user=nokirokai&theme=default&hide_border=false&background=f0f7ff&ring=5BA4CF&fire=5BA4CF&currStreakLabel=5BA4CF&sideLabels=1a1a2e&dates=888" />
+<img src="https://streak-stats.demolab.com?user=nokirokai&theme=default&hide_border=false&background=f0f7ff&ring=5BA4CF&fire=5BA4CF&currStreakLabel=5BA4CF&sideLabels=1a1a2e&dates=888" alt="GitHub streak" />
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nokirokai&theme=github-compact&hide_border=false&color=39d353&line=39d353&point=1a1a2e&area=true&area_color=39d35333" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nokirokai&theme=github-compact&hide_border=false&color=39d353&line=39d353&point=1a1a2e&area=true&area_color=39d35333" width="100%" alt="Contribution graph"/>
 
 </div>
 
@@ -155,7 +212,7 @@ git push origin feat/your-idea
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white&style=for-the-badge)](https://facebook.com/angel.bitangcol.3)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white&style=for-the-badge)](https://instagram.com/nokiro.kai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://linkedin.com/in/angel-bitangcol-2a5786404)
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white&style=for-the-badge)](https://tiktok.com/@nokiorkai)
+[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white&style=for-the-badge)](https://tiktok.com/@nokirokai)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white&style=for-the-badge)](https://github.com/nokirokai)
 
 </div>
